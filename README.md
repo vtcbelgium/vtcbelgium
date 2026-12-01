@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vtcbelgium/vtcbelgium/main/assets/othrys-mythology-banner.png" alt="Greek mountains and mythology — Exploring AI Automation" width="100%" />
+<img src="./assets/othrys-mythology-banner.png" alt="Greek mountains and mythology — Exploring AI Automation" width="100%" />
 
-### Hi 👋
+# Hi, I'm Jeroen 👋
 
-**Full Stack Developer & AI Automation Student · Privacy-First Web Utilities · Builder**
+**Full-stack development & AI automation student · Software builder · Belgium**
 
 *Human perspective. Developer mindset. Learning by building.*
 
@@ -15,61 +15,71 @@
 
 </div>
 
-## 👋 A little about me
+## About me
 
-I'm studying **Full Stack Development & AI Automation at SyntraPXL**.
+I'm studying web fundamentals, full-stack development and AI automation at **SyntraPXL** (2026–2027). I learn by building practical applications, understanding how the components fit together, and improving them through testing and feedback.
 
-I enjoy turning ideas into fast, privacy-respecting, client-side tools. I use modern AI tooling to accelerate scaffolding and explore solutions, while keeping a strong focus on **code quality, deep understanding, automated testing, and clear architecture**.
+My interests include visual software architecture, reliable monitoring, privacy-conscious web utilities and responsible AI-assisted development. I value clear architecture, reproducible results and human oversight over unnecessary complexity.
 
-> **My unique angle:** Combining a people-first background with genuine curiosity about technology to build tools that are reliable, accessible, and transparent.
+## 🏛️ Featured portfolio — OTHRYS
 
-## 🛠️ Tech Stack & Tools
+[**OTHRYS**](https://othrys.be/) is my personal software workshop and learning portfolio, bringing together independent applications, tools and experiments. These are development and educational projects, not claims of production readiness.
+
+| Project | What it does | Technologies / focus | Explore |
+| :--- | :--- | :--- | :--- |
+| **OTHRYS Designer** | Interactive visual architecture editor and repository mapper; explore and explain software structure through diagrams. | Angular, TypeScript, SVG, local-first design | [Browser beta](https://draw.othrys.be/) |
+| **OTHRYS Monitor** | Read-only website health and technical SEO scanner, with observable findings and monitoring history. | TypeScript, Node.js, Angular, SQLite, Electron | [Browser beta](https://monitor.othrys.be/) |
+| **OTHRYS Support** | Local website monitoring workspace with scheduled scans, availability history and incident tracking. | Node.js, TypeScript, SQLite, REST APIs | In development |
+| **OTHRYS Web** | Portfolio, web utilities and software experiments. | TypeScript, web development, Cloudflare | [Portfolio](https://othrys.be/) |
+
+The OTHRYS applications are currently under active development; source code for the private projects is not publicly available.
+
+## 🛠️ Skills & tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,vite,mysql,git,github,linux,vscode&theme=dark" alt="TypeScript, JavaScript, HTML, CSS, Vite, MySQL, Git, GitHub, Linux, VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,ts,angular,nodejs,express,mysql,sqlite,git,github,linux,vscode,docker,cloudflare&theme=dark&perline=8" alt="HTML, CSS, Bootstrap, JavaScript, TypeScript, Angular, Node.js, Express, MySQL, SQLite, Git, GitHub, Linux, VS Code, Docker, Cloudflare" />
 </p>
 
-- **Frontend & Languages:** TypeScript, JavaScript (ES6+), HTML5, CSS3, Responsive Design, Bootstrap
-- **Testing & Tooling:** Vitest, Vite, npm, Git, GitHub Actions, Linux / CLI
-- **Data & APIs:** SQL / MySQL, REST APIs, JSON, Fetch API, Web Crypto API
-- **Focus Areas:** Client-side privacy (zero server uploads), modular architecture, test-driven reliability
+| Area | Skills and hands-on practice |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, Flexbox, Bootstrap, responsive design, JavaScript, TypeScript, Angular components, routing, services and signals |
+| **Backend & APIs** | Node.js, Express, REST APIs, JSON, HTTP methods, CRUD, CORS, Swagger / OpenAPI and Insomnia |
+| **Databases** | SQL, MySQL, relational database design, ERDs, normalization (1NF–3NF), SQLite in local applications |
+| **Development workflow** | Git, GitHub, branches, pull requests, code review, Scrum, VS Code, npm, Linux, SSH and WSL |
+| **Quality & deployment** | Unit testing with Vitest, browser testing, Vite, GitHub Actions, Docker and Cloudflare deployment workflows |
+| **Architecture & AI** | Modular applications, client-side privacy, visual system diagrams, AI-assisted development, verification and experimentation |
 
-## 🚀 Featured Tools & Open Source Projects
+I am actively developing these skills through coursework and personal projects rather than presenting every technology as an area of professional expertise.
 
-Here are five of my most interesting projects, built with a strong focus on **privacy-first architecture**, **client-side computing** (zero server data transmission), and **clean TypeScript & test-driven code**:
+## 🚀 Public repositories & utilities
 
-| Project | Highlights & Capabilities | Tech Stack | Direct Links |
-| :--- | :--- | :--- | :--- |
-| 📄 **FillThisPDF** | Free browser-based PDF form filler. Fill, sign, and export forms privately with zero server uploads, no watermarks, and no signups. Multilingual support (EN / NL / FR). | TypeScript<br>pdf-lib<br>PDF.js<br>Vite | [🔗 **Live App**](https://vtcbelgium.github.io/fillthispdf-web/)<br>[💻 **Source Code**](https://github.com/vtcbelgium/fillthispdf-web) |
-| 🌍 **World Time** | Interactive world clock & timezone comparison tool. Fast city search, live UTC offset calculations, and visual day/night indicators. | JavaScript<br>REST APIs<br>CSS3<br>Responsive | [🔗 **Live App**](https://worldtime.othrys.be/)<br>[🏛️ **OTHRYS Web**](https://othrys.be/) |
-| 🔒 **Base64 Inspector** | Client-side Base64 encoder, decoder, and UTF-8 inspector. Features real-time byte breakdown, padding validation, and automated unit test suite. | TypeScript<br>Vitest<br>Vite<br>JSDOM | [💻 **Source Code**](https://github.com/vtcbelgium/base64)<br>[🧪 **Test Specs**](https://github.com/vtcbelgium/base64/tree/main/tests) |
-| 📊 **CSV to JSON** | Fast in-browser CSV & TSV converter. Auto-detects delimiters, handles quoted/escaped cells, provides an interactive table preview, and exports formatted JSON. | TypeScript<br>Vitest<br>DOM Testing<br>Vite | [💻 **Source Code**](https://github.com/vtcbelgium/csvtojson)<br>[🧪 **Test Specs**](https://github.com/vtcbelgium/csvtojson/tree/main/tests) |
-| 🛡️ **Hash Checker** | Cryptographic hash generator & file checksum verifier (SHA-256, SHA-512, MD5). Computes digests in-memory via browser Web Crypto API with drag-and-drop file verification. | TypeScript<br>Web Crypto<br>Vitest<br>Vite | [💻 **Source Code**](https://github.com/vtcbelgium/hashchecker)<br>[🧪 **Test Specs**](https://github.com/vtcbelgium/hashchecker/tree/main/tests) |
+These smaller projects demonstrate practical browser development, data transformation and privacy-conscious tool design.
 
-### 🌐 Additional Live Utilities & Experiments ([OTHRYS](https://othrys.be/))
-- ⏱️ [**Unix Time**](https://unixtime.othrys.be/) — Live epoch timestamp and human-readable date converter.
-- 🔑 [**UUID Generator**](https://github.com/vtcbelgium/uuidgen) — Cryptographically secure RFC 4122 v4 UUID generator ([Source](https://github.com/vtcbelgium/uuidgen)).
-- 🖼️ [**Shrink My Photo**](https://vtcbelgium.github.io/shrinkmyphoto-pages/) — Private, browser-based image compression.
-- 📱 [**Free QR**](https://vtcbelgium.github.io/freeqr-pages/) — Instant client-side QR code generator.
+| Project | Highlights | Explore |
+| :--- | :--- | :--- |
+| **FillThisPDF** | Browser-based PDF form filling, signing and export. | [Source](https://github.com/vtcbelgium/fillthispdf-web) · [Live app](https://vtcbelgium.github.io/fillthispdf-web/) |
+| **World Time** | Timezone comparison, city search and day/night indicators. | [Source](https://github.com/vtcbelgium/worldtime-web) · [Live app](https://worldtime.othrys.be/) |
+| **Base64 Inspector** | Base64 encoding, decoding and UTF-8 inspection. | [Source](https://github.com/vtcbelgium/base64) |
+| **CSV to JSON** | Browser-based CSV/TSV conversion and JSON export. | [Source](https://github.com/vtcbelgium/csvtojson) |
+| **Hash Checker** | File checksum verification and hash generation. | [Source](https://github.com/vtcbelgium/hashchecker) |
+| **Shrink My Photo** | Client-side image compression. | [Source](https://github.com/vtcbelgium/shrinkmyphoto) |
+| **Free QR** | Client-side QR code generation. | [Source](https://github.com/vtcbelgium/freeqr) |
 
-## 🏛️ About OTHRYS
+## 🎯 Current learning focus
 
-[**OTHRYS**](https://othrys.be/) is my personal workshop for building lightweight web utilities and experimenting with automated software workflows. It represents my standard for software: clean, functional, respecting user privacy, and built with craftsmanship.
+- Build complete Angular frontends connected to Express REST APIs and relational databases.
+- Understand data flow from components and services through HTTP to the database.
+- Practice collaborative Git workflows and explain architectural decisions clearly.
+- Improve visual system design, testing, monitoring and reliable AI-assisted engineering.
+- Explore open-source collaboration and multi-tenant application design.
 
-## 🎯 What I'm currently focused on
+## 🤝 Let's connect
 
-- Mastering **TypeScript** and modular system architecture
-- Writing reliable **unit and integration tests** with Vitest
-- Working with **relational databases (MySQL)** and scalable REST APIs
-- Deepening my understanding of **responsible, verifiable AI-assisted engineering**
+I'm interested in internship opportunities where I can contribute to real-world software projects, learn from experienced developers and grow as a full-stack engineer. Outside technology, I'm passionate about history, cultural heritage and travel.
+
+[LinkedIn](https://www.linkedin.com/in/jeroen-pauwels/) · [Portfolio](https://othrys.be/) · [Email](mailto:vtcbelgium@gmail.com)
 
 ---
-
-### 🤝 Let's connect!
-
-Beyond coding, I'm passionate about history, cultural heritage, and travel. I am actively looking for **internship opportunities** where I can contribute to real-world codebases, learn from experienced senior developers, and grow as a full-stack engineer.
-
-Feel free to explore my repositories or get in touch via [**LinkedIn**](https://www.linkedin.com/in/jeroen-pauwels/), [**vtcbelgium@gmail.com**](mailto:vtcbelgium@gmail.com), or [**othrys.be**](https://othrys.be/).
 
 <div align="center">
 
