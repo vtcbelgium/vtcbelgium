@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/othrys-mythology-banner.png" alt="Greek mountains and mythology — Exploring AI Automation" width="100%" />
+<img src="./assets/othrys-profile-banner.png" alt="Moonlit OTHRYS mountain landscape — Exploring AI Automation" width="100%" />
 
 # Hi, I'm Jeroen 👋
 
