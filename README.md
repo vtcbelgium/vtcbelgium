@@ -36,11 +36,33 @@ The OTHRYS applications are currently under active development; source code for 
 
 ## 🛠️ My toolbox
 
-The technologies and tools I use for OTHRYS, coursework and practical development. Select any icon to explore its official website or documentation.
+The technologies I use for OTHRYS, coursework and practical development. Click any logo to explore its official website or documentation.
 
 <table>
-  
-  
+  <tr>
+    <td width="28%"><strong>Frontend</strong><br/><sub>Web interfaces &amp; components</sub></td>
+    <td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML5" title="HTML5" width="42" height="42" /></a> &nbsp; <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS3" title="CSS3" width="42" height="42" /></a> &nbsp; <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" alt="Bootstrap" title="Bootstrap" width="42" height="42" /></a> &nbsp; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" width="42" height="42" /></a> &nbsp; <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" alt="TypeScript" title="TypeScript" width="42" height="42" /></a> &nbsp; <a href="https://angular.dev/"><img src="https://skillicons.dev/icons?i=angular&amp;theme=dark" alt="Angular" title="Angular" width="42" height="42" /></a></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Backend &amp; APIs</strong><br/><sub>Services &amp; data exchange</sub></td>
+    <td><a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" alt="Node.js" title="Node.js" width="42" height="42" /></a> &nbsp; <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express&amp;theme=dark" alt="Express" title="Express" width="42" height="42" /></a> &nbsp; <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py&amp;theme=dark" alt="Python" title="Python" width="42" height="42" /></a></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Data &amp; modeling</strong><br/><sub>Storage, queries &amp; schemas</sub></td>
+    <td><a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" title="MySQL" width="42" height="42" /></a> &nbsp; <a href="https://sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" alt="SQLite" title="SQLite" width="42" height="42" /></a> &nbsp; <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" alt="Supabase" title="Supabase" width="42" height="42" /></a></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Development workflow</strong><br/><sub>Editors, collaboration &amp; planning</sub></td>
+    <td><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" title="Git" width="42" height="42" /></a> &nbsp; <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" title="GitHub" width="42" height="42" /></a> &nbsp; <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" alt="VS Code" title="VS Code" width="42" height="42" /></a> &nbsp; <a href="https://www.npmjs.com/"><img src="https://skillicons.dev/icons?i=npm&amp;theme=dark" alt="npm" title="npm" width="42" height="42" /></a> &nbsp; <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" alt="GitHub Actions" title="GitHub Actions" width="42" height="42" /></a></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Systems &amp; deployment</strong><br/><sub>Infrastructure &amp; application delivery</sub></td>
+    <td><a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" alt="Linux" title="Linux" width="42" height="42" /></a> &nbsp; <a href="https://ubuntu.com/"><img src="https://skillicons.dev/icons?i=ubuntu&amp;theme=dark" alt="Ubuntu" title="Ubuntu" width="42" height="42" /></a> &nbsp; <a href="https://www.microsoft.com/windows/"><img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" alt="Windows" title="Windows" width="42" height="42" /></a> &nbsp; <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" alt="Docker" title="Docker" width="42" height="42" /></a> &nbsp; <a href="https://www.cloudflare.com/"><img src="https://skillicons.dev/icons?i=cloudflare&amp;theme=dark" alt="Cloudflare" title="Cloudflare" width="42" height="42" /></a> &nbsp; <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" alt="Vercel" title="Vercel" width="42" height="42" /></a> &nbsp; <a href="https://www.electronjs.org/"><img src="https://skillicons.dev/icons?i=electron&amp;theme=dark" alt="Electron" title="Electron" width="42" height="42" /></a></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Testing &amp; quality</strong><br/><sub>Build &amp; verification</sub></td>
+    <td><a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="Vite" title="Vite" width="42" height="42" /></a> &nbsp; <a href="https://vitest.dev/"><img src="https://skillicons.dev/icons?i=vitest&amp;theme=dark" alt="Vitest" title="Vitest" width="42" height="42" /></a></td>
+  </tr>
 </table>
 
 **Concepts & methodologies:** responsive design, Angular signals, CRUD, CORS, relational modeling, ERDs, database normalization (1NF–3NF), code review, Scrum, modular architecture, client-side privacy and AI-assisted verification.
