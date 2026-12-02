@@ -49,7 +49,7 @@ The technologies I use for OTHRYS, coursework and practical development. Click a
   </tr>
   <tr>
     <td width="28%"><strong>Data &amp; modeling</strong><br/><sub>Storage, queries &amp; schemas</sub></td>
-    <td><a href="https://www.mysql.com/"><img src="./assets/toolbox/mysql.svg" alt="MySQL" title="MySQL" width="42" height="42" /></a> &nbsp; <a href="https://sqlite.org/"><img src="./assets/toolbox/sqlite.svg" alt="SQLite" title="SQLite" width="42" height="42" /></a> &nbsp; <a href="https://supabase.com/"><img src="./assets/toolbox/supabase.svg" alt="Supabase" title="Supabase" width="42" height="42" /></a> &nbsp; <a href="https://tableplus.com/"><img src="https://cdn.simpleicons.org/tableplus" alt="TablePlus" title="TablePlus" width="42" height="42" /></a> &nbsp; <a href="https://drawsql.app/"><img src="https://cdn.simpleicons.org/drawsql" alt="DrawSQL" title="DrawSQL" width="42" height="42" /></a></td>
+    <td><a href="https://www.mysql.com/"><img src="./assets/toolbox/mysql.svg" alt="MySQL" title="MySQL" width="42" height="42" /></a> &nbsp; <a href="https://sqlite.org/"><img src="./assets/toolbox/sqlite.svg" alt="SQLite" title="SQLite" width="42" height="42" /></a> &nbsp; <a href="https://supabase.com/"><img src="./assets/toolbox/supabase.svg" alt="Supabase" title="Supabase" width="42" height="42" /></a></td>
   </tr>
   <tr>
     <td width="28%"><strong>Development workflow</strong><br/><sub>Editors, collaboration &amp; planning</sub></td>
