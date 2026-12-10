@@ -4,7 +4,7 @@
 
 # Hi, I'm Jeroen 👋
 
-**Full-stack development & AI automation student · Software builder · Belgium**
+**Full Stack & AI Automation Developer student · Telecom background · Belgium**
 
 *Human perspective. Developer mindset. Learning by building.*
 
@@ -17,114 +17,97 @@
 
 ## About me
 
-I'm studying web fundamentals, full-stack development and AI automation at **SyntraPXL** (2026–2027). I learn by building practical applications, understanding how the components fit together, and improving them through testing and feedback.
+I'm Jeroen Pauwels, a **Full Stack & AI Automation Developer student at SyntraPXL (2026–2027)**, with a professional background in telecom customer care and technical operations.
 
-My interests include visual software architecture, reliable monitoring, privacy-conscious web utilities and responsible AI-assisted development. I value clear architecture, reproducible results and human oversight over unnecessary complexity.
+Before returning to education, I worked at **Mobile Vikings (2023–2026)** in customer care. That experience shaped my interest in practical software, internal tools and automation that can improve everyday workflows.
 
-## 🏛️ Featured portfolio — OTHRYS
+I learn by building, documenting, testing and questioning how systems work. My particular interests are AI integration, software architecture, reliable automation and responsible AI-assisted development.
 
-[**OTHRYS**](https://othrys.be/) is my personal software workshop and learning portfolio, bringing together independent applications, tools and experiments. These are development and educational projects, not claims of production readiness.
+## 🎓 Education — SyntraPXL
 
-| Project | What it does | Technologies / focus | Explore |
-| :--- | :--- | :--- | :--- |
-| **OTHRYS Designer** | Interactive visual architecture editor and repository mapper; explore and explain software structure through diagrams. | Angular, TypeScript, SVG, local-first design | [Browser beta](https://draw.othrys.be/) |
-| **OTHRYS Monitor** | Read-only website health and technical SEO scanner, with observable findings and monitoring history. | TypeScript, Node.js, Angular, SQLite, Electron | [Browser beta](https://monitor.othrys.be/) |
-| **OTHRYS Support** | Local website monitoring workspace with scheduled scans, availability history and incident tracking. | Node.js, TypeScript, SQLite, REST APIs | In development |
-| **OTHRYS Web** | Portfolio, web utilities and software experiments. | TypeScript, web development, Cloudflare | [Portfolio](https://othrys.be/) |
+[Full Stack & AI Automation Developer — official programme](https://business.syntrapxl.be/opleidingen/voltijdse-dagopleiding-full-stack-ai-automation-developer)
 
-The OTHRYS applications are currently under active development; source code for the private projects is not publicly available.
+| Curriculum area | Topics |
+| :--- | :--- |
+| Frontend | HTML, CSS, JavaScript, TypeScript, Angular |
+| Backend & data | Node.js, Express, REST APIs, MySQL, relational modeling |
+| Integration | API consumption, Supabase, MCP |
+| AI & automation | Workflow automation, AI integration and AI flows |
+| Engineering practice | Git, Scrum, testing, security and deployment |
 
-## 🛠️ My toolbox
+The table describes the scope of my training, including modules still in progress.
 
-The technologies I use for OTHRYS, coursework and practical development. Click any logo to explore its official website or documentation.
+Recent coursework includes Angular applications, REST APIs, relational database design and a full-stack badge-management exercise with authentication and role-based access. I am also working on a library seat-reservation project as part of my studies.
+
+## 🏛️ Independent research & development — OTHRYS
+
+[**OTHRYS**](https://othrys.be/) is my personal, non-commercial software workshop and learning portfolio. I use it to explore ideas beyond the classroom and turn them into prototypes, experiments and practical tools.
+
+| Project | Focus | Explore |
+| :--- | :--- | :--- |
+| **MONK / Monastery** | Research into AI input and context optimization, retrieval, skill selection and evaluation. The Codex documents findings and the techniques being explored. | [Research portfolio](https://monk.othrys.be/) |
+| **AEGIS** | Research and development of safeguards for AI-assisted workflows, including policy checks and human oversight. | [Project overview](https://othrys.be/aegis) |
+| **TEKTON** | MCP-based integration between AI clients and authorized local development environments. | [Project overview](https://othrys.be/tekton) |
+| **DRAW** | An Angular-based visual workspace for software architecture, diagrams and repository exploration. | [Browser workspace](https://draw.othrys.be/) |
+
+Additional projects explore website monitoring, internal support tooling and local-first applications.
+
+These are independently pursued, AI-assisted development and research projects at different stages of maturity. They are not commercial products, production-readiness claims or evidence that I have mastered every technology involved. Some source repositories are private; the links above lead to project descriptions or demonstrations.
+
+### How I work with AI
+
+I use AI coding assistants for research, implementation support and troubleshooting. My learning process emphasizes understanding the architecture, reviewing generated code, reproducing tests, documenting failures and distinguishing experimental results from validated findings.
+
+## 🛠️ Technologies & learning areas
 
 <table>
   <tr>
-    <td width="28%"><strong>Frontend</strong><br/><sub>Web interfaces &amp; components</sub></td>
-    <td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="./assets/toolbox/html5.svg" alt="HTML5" title="HTML5" width="42" height="42" /></a> &nbsp; <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="./assets/toolbox/css3.svg" alt="CSS3" title="CSS3" width="42" height="42" /></a> &nbsp; <a href="https://getbootstrap.com/"><img src="./assets/toolbox/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="42" height="42" /></a> &nbsp; <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/toolbox/javascript.svg" alt="JavaScript" title="JavaScript" width="42" height="42" /></a> &nbsp; <a href="https://www.typescriptlang.org/"><img src="./assets/toolbox/typescript.svg" alt="TypeScript" title="TypeScript" width="42" height="42" /></a> &nbsp; <a href="https://angular.dev/"><img src="./assets/toolbox/angular.svg" alt="Angular" title="Angular" width="42" height="42" /></a></td>
+    <td width="28%"><strong>Frontend</strong></td>
+    <td><img src="./assets/toolbox/html5.svg" alt="HTML5" title="HTML5" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/css3.svg" alt="CSS3" title="CSS3" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/javascript.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/typescript.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/angular.svg" alt="Angular" title="Angular" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></td>
   </tr>
   <tr>
-    <td width="28%"><strong>Backend &amp; APIs</strong><br/><sub>Services &amp; data exchange</sub></td>
-    <td><a href="https://nodejs.org/"><img src="./assets/toolbox/node-js.svg" alt="Node.js" title="Node.js" width="42" height="42" /></a> &nbsp; <a href="https://expressjs.com/"><img src="./assets/toolbox/express.svg" alt="Express" title="Express" width="42" height="42" /></a> &nbsp; <a href="https://www.python.org/"><img src="./assets/toolbox/python.svg" alt="Python" title="Python" width="42" height="42" /></a> &nbsp; <a href="https://insomnia.rest/"><img src="./assets/toolbox/insomnia.svg" alt="Insomnia" title="Insomnia" width="42" height="42" /></a> &nbsp; <a href="https://swagger.io/"><img src="./assets/toolbox/swagger.svg" alt="Swagger" title="Swagger" width="42" height="42" /></a> &nbsp; <a href="https://www.openapis.org/"><img src="./assets/toolbox/openapi.svg" alt="OpenAPI" title="OpenAPI" width="42" height="42" /></a> &nbsp; <a href="https://github.com/typicode/json-server"><img src="./assets/toolbox/json-server.svg" alt="JSON Server" title="JSON Server" width="42" height="42" /></a></td>
+    <td><strong>Backend &amp; data</strong></td>
+    <td><img src="./assets/toolbox/node-js.svg" alt="Node.js" title="Node.js" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/express.svg" alt="Express" title="Express" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/mysql.svg" alt="MySQL" title="MySQL" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/supabase.svg" alt="Supabase" title="Supabase" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/python.svg" alt="Python" title="Python" width="36" height="36" /></td>
   </tr>
   <tr>
-    <td width="28%"><strong>Data &amp; modeling</strong><br/><sub>Storage, queries &amp; schemas</sub></td>
-    <td><a href="https://www.mysql.com/"><img src="./assets/toolbox/mysql.svg" alt="MySQL" title="MySQL" width="42" height="42" /></a> &nbsp; <a href="https://sqlite.org/"><img src="./assets/toolbox/sqlite.svg" alt="SQLite" title="SQLite" width="42" height="42" /></a> &nbsp; <a href="https://supabase.com/"><img src="./assets/toolbox/supabase.svg" alt="Supabase" title="Supabase" width="42" height="42" /></a></td>
+    <td><strong>AI &amp; automation</strong></td>
+    <td><img src="./assets/toolbox/mcp.svg" alt="MCP" title="MCP" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/n8n.svg" alt="n8n" title="n8n" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/ollama.svg" alt="Ollama" title="Ollama" width="36" height="36" /></td>
   </tr>
   <tr>
-    <td width="28%"><strong>Development workflow</strong><br/><sub>Editors, collaboration &amp; planning</sub></td>
-    <td><a href="https://git-scm.com/"><img src="./assets/toolbox/git.svg" alt="Git" title="Git" width="42" height="42" /></a> &nbsp; <a href="https://github.com/"><img src="./assets/toolbox/github.svg" alt="GitHub" title="GitHub" width="42" height="42" /></a> &nbsp; <a href="https://code.visualstudio.com/"><img src="./assets/toolbox/vs-code.svg" alt="VS Code" title="VS Code" width="42" height="42" /></a> &nbsp; <a href="https://www.npmjs.com/"><img src="./assets/toolbox/npm.svg" alt="npm" title="npm" width="42" height="42" /></a> &nbsp; <a href="https://github.com/features/actions"><img src="./assets/toolbox/github-actions.svg" alt="GitHub Actions" title="GitHub Actions" width="42" height="42" /></a> &nbsp; <a href="https://www.warp.dev/"><img src="./assets/toolbox/warp.svg" alt="Warp" title="Warp" width="42" height="42" /></a> &nbsp; <a href="https://www.gnu.org/software/bash/"><img src="./assets/toolbox/bash.svg" alt="Bash" title="Bash" width="42" height="42" /></a> &nbsp; <a href="https://learn.microsoft.com/powershell/"><img src="./assets/toolbox/powershell.svg" alt="PowerShell" title="PowerShell" width="42" height="42" /></a> &nbsp; <a href="https://trello.com/"><img src="./assets/toolbox/trello.svg" alt="Trello" title="Trello" width="42" height="42" /></a> &nbsp; <a href="https://github.com/features/issues"><img src="./assets/toolbox/github-projects.svg" alt="GitHub Projects" title="GitHub Projects" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>Systems &amp; deployment</strong><br/><sub>Infrastructure &amp; application delivery</sub></td>
-    <td><a href="https://www.kernel.org/"><img src="./assets/toolbox/linux.svg" alt="Linux" title="Linux" width="42" height="42" /></a> &nbsp; <a href="https://ubuntu.com/"><img src="./assets/toolbox/ubuntu.svg" alt="Ubuntu" title="Ubuntu" width="42" height="42" /></a> &nbsp; <a href="https://www.microsoft.com/windows/"><img src="./assets/toolbox/windows.svg" alt="Windows" title="Windows" width="42" height="42" /></a> &nbsp; <a href="https://www.docker.com/"><img src="./assets/toolbox/docker.svg" alt="Docker" title="Docker" width="42" height="42" /></a> &nbsp; <a href="https://www.cloudflare.com/"><img src="./assets/toolbox/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="42" height="42" /></a> &nbsp; <a href="https://vercel.com/"><img src="./assets/toolbox/vercel.svg" alt="Vercel" title="Vercel" width="42" height="42" /></a> &nbsp; <a href="https://www.electronjs.org/"><img src="./assets/toolbox/electron.svg" alt="Electron" title="Electron" width="42" height="42" /></a> &nbsp; <a href="https://www.debian.org/"><img src="./assets/toolbox/debian.svg" alt="Debian" title="Debian" width="42" height="42" /></a> &nbsp; <a href="https://learn.microsoft.com/windows/wsl/"><img src="./assets/toolbox/wsl.svg" alt="WSL" title="WSL" width="42" height="42" /></a> &nbsp; <a href="https://www.virtualbox.org/"><img src="./assets/toolbox/virtualbox.svg" alt="VirtualBox" title="VirtualBox" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>Testing &amp; quality</strong><br/><sub>Build &amp; verification</sub></td>
-    <td><a href="https://vite.dev/"><img src="./assets/toolbox/vite.svg" alt="Vite" title="Vite" width="42" height="42" /></a> &nbsp; <a href="https://vitest.dev/"><img src="./assets/toolbox/vitest.svg" alt="Vitest" title="Vitest" width="42" height="42" /></a> &nbsp; <a href="https://owasp.org/"><img src="./assets/toolbox/owasp.svg" alt="OWASP" title="OWASP" width="42" height="42" /></a> &nbsp; <a href="https://developer.chrome.com/docs/devtools/"><img src="./assets/toolbox/chrome-devtools.svg" alt="Chrome DevTools" title="Chrome DevTools" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>AI assistants</strong><br/><sub>Coding and research</sub></td>
-    <td><a href="https://chatgpt.com/"><img src="./assets/toolbox/chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="42" height="42" /></a> &nbsp; <a href="https://www.anthropic.com/claude-code"><img src="./assets/toolbox/claude-code.svg" alt="Claude Code" title="Claude Code" width="42" height="42" /></a> &nbsp; <a href="https://gemini.google.com/"><img src="./assets/toolbox/gemini.svg" alt="Gemini" title="Gemini" width="42" height="42" /></a> &nbsp; <a href="https://antigravity.google/"><img src="./assets/toolbox/antigravity.svg" alt="Antigravity" title="Antigravity" width="42" height="42" /></a> &nbsp; <a href="https://cursor.com/"><img src="./assets/toolbox/cursor.svg" alt="Cursor" title="Cursor" width="42" height="42" /></a> &nbsp; <a href="https://github.com/features/copilot"><img src="./assets/toolbox/github-copilot.svg" alt="GitHub Copilot" title="GitHub Copilot" width="42" height="42" /></a> &nbsp; <a href="https://opencode.ai/"><img src="./assets/toolbox/opencode.svg" alt="OpenCode" title="OpenCode" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>Local AI</strong><br/><sub>Models and inference</sub></td>
-    <td><a href="https://ollama.com/"><img src="./assets/toolbox/ollama.svg" alt="Ollama" title="Ollama" width="42" height="42" /></a> &nbsp; <a href="https://qwenlm.github.io/"><img src="./assets/toolbox/qwen.svg" alt="Qwen" title="Qwen" width="42" height="42" /></a> &nbsp; <a href="https://www.llama.com/"><img src="./assets/toolbox/llama.svg" alt="Llama" title="Llama" width="42" height="42" /></a> &nbsp; <a href="https://www.deepseek.com/"><img src="./assets/toolbox/deepseek.svg" alt="DeepSeek" title="DeepSeek" width="42" height="42" /></a> &nbsp; <a href="https://nousresearch.com/"><img src="./assets/toolbox/hermes.svg" alt="Hermes" title="Hermes" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>Automation</strong><br/><sub>Workflows and integration</sub></td>
-    <td><a href="https://n8n.io/"><img src="./assets/toolbox/n8n.svg" alt="n8n" title="n8n" width="42" height="42" /></a> &nbsp; <a href="https://modelcontextprotocol.io/"><img src="./assets/toolbox/mcp.svg" alt="MCP" title="MCP" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>Analytics</strong><br/><sub>Traffic and search</sub></td>
-    <td><a href="https://marketingplatform.google.com/about/analytics/"><img src="./assets/toolbox/google-analytics.svg" alt="Google Analytics" title="Google Analytics" width="42" height="42" /></a> &nbsp; <a href="https://search.google.com/search-console/about"><img src="./assets/toolbox/google-search-console.svg" alt="Google Search Console" title="Google Search Console" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>Architecture &amp; knowledge</strong><br/><sub>Diagrams and notes</sub></td>
-    <td><a href="https://mermaid.js.org/"><img src="./assets/toolbox/mermaid.svg" alt="Mermaid" title="Mermaid" width="42" height="42" /></a> &nbsp; <a href="https://obsidian.md/"><img src="./assets/toolbox/obsidian.svg" alt="Obsidian" title="Obsidian" width="42" height="42" /></a></td>
-  </tr>
-  <tr>
-    <td width="28%"><strong>Creative tools</strong><br/><sub>Image generation</sub></td>
-    <td><a href="https://www.comfy.org/"><img src="./assets/toolbox/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="42" height="42" /></a> &nbsp; <a href="https://stability.ai/"><img src="./assets/toolbox/stable-diffusion.svg" alt="Stable Diffusion" title="Stable Diffusion" width="42" height="42" /></a></td>
+    <td><strong>Engineering workflow</strong></td>
+    <td><img src="./assets/toolbox/git.svg" alt="Git" title="Git" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/github.svg" alt="GitHub" title="GitHub" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/linux.svg" alt="Linux" title="Linux" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/docker.svg" alt="Docker" title="Docker" width="36" height="36" /> &nbsp; <img src="./assets/toolbox/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="36" height="36" /></td>
   </tr>
 </table>
 
-**Concepts & methodologies:** responsive design, Angular signals, CRUD, CORS, relational modeling, ERDs, database normalization (1NF–3NF), code review, Scrum, modular architecture, client-side privacy and AI-assisted verification.
+**Coursework and practical foundations:** Angular, TypeScript, JavaScript, Express, SQL, REST APIs, Git and database modeling.
 
-I am actively developing these skills through coursework and personal projects rather than presenting every technology as an area of professional expertise.
+**Independent exploration:** Python, MCP, n8n, local language models, AI evaluation, security guardrails, deployment and software architecture.
 
-## 🚀 Public repositories & utilities
+## 📂 Selected public repositories
 
-These smaller projects demonstrate practical browser development, data transformation and privacy-conscious tool design.
+Small, accessible examples of browser utilities and data-processing tools.
 
-| Project | Highlights | Explore |
+| Project | What it demonstrates | Source |
 | :--- | :--- | :--- |
-| **FillThisPDF** | Browser-based PDF form filling, signing and export. | [Source](https://github.com/vtcbelgium/fillthispdf-web) · [Live app](https://vtcbelgium.github.io/fillthispdf-web/) |
-| **World Time** | Timezone comparison, city search and day/night indicators. | [Source](https://github.com/vtcbelgium/worldtime-web) · [Live app](https://worldtime.othrys.be/) |
-| **Base64 Inspector** | Base64 encoding, decoding and UTF-8 inspection. | [Source](https://github.com/vtcbelgium/base64) |
-| **CSV to JSON** | Browser-based CSV/TSV conversion and JSON export. | [Source](https://github.com/vtcbelgium/csvtojson) |
-| **Hash Checker** | File checksum verification and hash generation. | [Source](https://github.com/vtcbelgium/hashchecker) |
-| **Shrink My Photo** | Client-side image compression. | [Source](https://github.com/vtcbelgium/shrinkmyphoto) |
-| **Free QR** | Client-side QR code generation. | [Source](https://github.com/vtcbelgium/freeqr) |
+| World Time | Timezone comparison and browser UI | [Repository](https://github.com/vtcbelgium/worldtime-web) |
+| CSV to JSON | Structured data transformation | [Repository](https://github.com/vtcbelgium/csvtojson) |
+| Base64 Inspector | Encoding, decoding and UTF-8 inspection | [Repository](https://github.com/vtcbelgium/base64) |
+| Hash Checker | File checksums and hash generation | [Repository](https://github.com/vtcbelgium/hashchecker) |
+| Shrink My Photo | Client-side image processing | [Repository](https://github.com/vtcbelgium/shrinkmyphoto) |
+| Free QR | Client-side QR code generation | [Repository](https://github.com/vtcbelgium/freeqr) |
 
-## 🎯 Current learning focus
+## 🤝 Internship interests
 
-- Build complete Angular frontends connected to Express REST APIs and relational databases.
-- Understand data flow from components and services through HTTP to the database.
-- Practice collaborative Git workflows and explain architectural decisions clearly.
-- Improve visual system design, testing, monitoring and reliable AI-assisted engineering.
-- Explore open-source collaboration and multi-tenant application design.
+I'm looking for a **four-week internship** where I can learn from experienced developers, contribute to a real project and connect my previous operational experience with my growing technical skills.
 
-## 🤝 Let's connect
+I'm open to full-stack and frontend development, with a particular interest in AI automation, API integration, internal tools and customer-service workflows.
 
-I'm interested in internship opportunities where I can contribute to real-world software projects, learn from experienced developers and grow as a full-stack engineer. Outside technology, I'm passionate about history, cultural heritage and travel.
-
-[LinkedIn](https://www.linkedin.com/in/jeroen-pauwels/) · [Portfolio](https://othrys.be/) · [Email](mailto:vtcbelgium@gmail.com)
+[Portfolio](https://othrys.be/) · [LinkedIn](https://www.linkedin.com/in/jeroen-pauwels/) · [Email](mailto:vtcbelgium@gmail.com)
 
 ---
 
 <div align="center">
 
-<sub>Curiosity brought me here. Building things keeps me learning.</sub>
+<sub>Human perspective. Developer mindset. Learning by building.</sub>
 
 </div>
